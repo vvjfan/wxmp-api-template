@@ -1,0 +1,30 @@
+# 开发环境配置
+
+spring:
+  # 数据库配置
+  datasource:
+    url: jdbc:postgresql://localhost:5432/wechat_mini_program_dev
+    username: postgres
+    password: postgres
+
+  # JPA配置
+  jpa:
+    show-sql: true
+    properties:
+      hibernate:
+        format_sql: true
+
+  # 日志配置
+  logging:
+    level:
+      root: INFO
+      com.example.demoapi: DEBUG
+      org.springframework.web: DEBUG
+      org.springframework.security: DEBUG
+
+  # Actuator配置
+  management:
+    endpoints:
+      web:
+        exposure:
+          include: "*"
